@@ -1,4 +1,5 @@
 Student Management System in Java
+
 About the Project
 
 A console-based Student Management System developed using Java to practice methods, parameter passing, method overloading, Java Collections Framework, exception handling, and file handling.
@@ -38,4 +39,4 @@ Completed as a Java learning project.
 
 Author
 
-Add your GitHub profile link here.
+Ashish Kumar
